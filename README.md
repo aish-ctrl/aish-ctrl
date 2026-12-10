@@ -91,3 +91,4 @@ Internships and entry-level roles in Data Analytics, Data Science, AI/ML, and
 Software Development.
 
 Contact: [LinkedIn](https://www.linkedin.com/in/aishwarya-b-c-5b5498325/)
+email: aishuabc6@gmail.com

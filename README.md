@@ -26,6 +26,15 @@ Technical Skills
 
 
 Featured Projects
+[ResearchLens – AI-Powered Research Assistant](https://researchlens-research.streamlit.app/) | [GitHub](https://github.com/aish-ctrl/ResearchLens)
+
+AI-powered research assistant that analyzes research papers using Retrieval-Augmented Generation (RAG), enabling users to search, summarize, compare, and explore academic PDFs.
+
+- Built a PDF processing pipeline using PyMuPDF for text extraction, cleaning, and document chunking.
+- Generated semantic embeddings using MiniLM and stored document vectors in ChromaDB for similarity-based retrieval.
+- Integrated Google Gemini API to provide context-aware question answering and automated research paper summarization.
+- Developed interactive features for paper comparison, topic clustering using KMeans and PCA, and research report export.
+- Built a multi-feature web application using Streamlit and deployed it publicly using Streamlit Community Cloud.
 
 [UPI Guard: UPI Transaction Fraud Detection](https://github.com/aish-ctrl/upi-guard)
 SQL- and Python-based system for analyzing UPI transactions and flagging

@@ -26,6 +26,7 @@ Technical Skills
 
 
 Featured Projects
+
 [ResearchLens – AI-Powered Research Assistant](https://researchlens-research.streamlit.app/) | [GitHub](https://github.com/aish-ctrl/ResearchLens)
 
 AI-powered research assistant that analyzes research papers using Retrieval-Augmented Generation (RAG), enabling users to search, summarize, compare, and explore academic PDFs.
